@@ -38,7 +38,7 @@ I filled the complaint attaching the following pictures (only 5 per posts were a
 
 ![task-manager](./pic/task-manager.png)
 
-![cpuinfo](./pic/cupinfo.png)
+![cpuinfo](./pic/cpuinfo.png)
 
 ![dmidecode](./pic/dmidecode.png)
 
