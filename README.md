@@ -76,9 +76,35 @@ The number from the back of the drive board actually reveals a lot RM1135T_005_M
 
 Well, yes, I provided this additional evidence in reply, but honestly I don't even believe any human is engaged in the review process so the "Qwen" LLM is just wasting my time following it's master prompt to optimize the platform. TBC...
 
+... So I got the "final" reply
+
+```
+Dear Customer,
+
+Thank you for contacting AliExpress regarding your order 3078743015461057.
+
+We are regret to inform that your appeal request was closed.
+
+Regarding this request, we have carefully revisited all
+the proof provided, including the newly updated proof and found that the proof is not effective enough to prove your claim. And now this request has exceeded the AliExpress protection period.
+
+Your kind understanding and cooperation will be appreciated.
+
+Note:Please do not reply to this email/message due to reply can not be received in this mailbox.
+
+Respectfully,
+
+AliExpress Customer Care
+
+www.aliexpress.com
+```
+
+That is very interesting as when I opened the dispute the protection period was 20 days. I on purpose didn't click the button to confirm receipt not to release the money to the scammer. Magically within less than a week the protection period has been exceeded. Well, and how the heck the email AEbuyerservice@aliexpress.com from where the communication was sent suddenly "cannot receive mails". Yeah, I see, they just put me on spam list, oh well :facepalm: BTW, of course I checked the email headers, it's a legitimate email communication.
+
 Let's not forget what China is, a comunism where The Party can give orders to any business. If you just look at the news about the computer hardware speculation crash in China, about piles of DDR4 memory in stock, etc, literally making many small suppliers from Aliexpress default these days I wouldn't be surprised if Aliexpress received an explicit order to protect such small businesses "at all cost". Therefore making a fake offer to lure customers to buy something they wouldn't buy otherwise even if set right away at the correct -40% price is a strategy that works.
 
 ## Closing line
 
 The lack of warranty for products from China (well, especially a real waranty you could realistically exercise) made me always do only necessary purchases which I can't do locally, but over the years I build up trust to the platform. I'm not saying the ~200 chf was a lot to my budget nor the opposite that I wouldn't bother at all throwing it away, but I'm glad the platform reset my expectations at low loss. There's stil many honest hard working sellers on it selling things I need so realistically I'm not going to stop using it, but yeah, it's a bitter taste knowing that they protect scammers.
 
+UPDATE: With the "final" answer from Aliexpress, added inline above, I'm not sure so no, I'm sad but I won't buy anything on Aliexpress until their reputation gets better. I've just found r/Aliexpress with tons of complains which upon quick scan have one thing in common, the platform became really bad this autumn. It's sad, but I guess the geo political situation put a stress at China. First USA tariffs, then EU surcharge demotivating EU customers, also the global mess with the Iraq war which made all the shipments more expensive... these are bad times. Let's hope it won't got any worse :fingerscrossed:
